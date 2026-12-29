@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Frido, freundlicher Roboter">
+<line x1="60" y1="8" x2="60" y2="22" stroke="#5b6675" stroke-width="4" stroke-linecap="round"/><circle cx="60" cy="8" r="6" fill="#ff9f1c"/>
+<rect x="18" y="22" width="84" height="70" rx="20" fill="#1f6feb"/><rect x="26" y="32" width="68" height="44" rx="14" fill="#eaf2ff"/>
+<circle cx="46" cy="52" r="8" fill="#1b2430"/><circle cx="74" cy="52" r="8" fill="#1b2430"/><circle cx="48.5" cy="49.5" r="2.5" fill="#fff"/><circle cx="76.5" cy="49.5" r="2.5" fill="#fff"/>
+<path d="M44 64 Q60 76 76 64" stroke="#1b2430" stroke-width="4" fill="none" stroke-linecap="round"/>
+<circle cx="34" cy="64" r="4" fill="#ffb4b4" opacity=".8"/><circle cx="86" cy="64" r="4" fill="#ffb4b4" opacity=".8"/>
+<rect x="38" y="92" width="44" height="18" rx="8" fill="#1759c4"/><circle cx="60" cy="101" r="4" fill="#ff9f1c"/>
+</svg>

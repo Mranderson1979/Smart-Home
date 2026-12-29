@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mranderson1979.github.io/smart-home/sitemap.xml
